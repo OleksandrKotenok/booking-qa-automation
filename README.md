@@ -2,7 +2,7 @@
 
 UI and API test automation — Playwright, TypeScript, Page Object Model
 
-End-to-end test automation for the QA test task: UI tests against `Booking.com` car rental section and API tests against the public `restful-api.dev` REST API.
+End-to-end test automation: UI tests against `Booking.com` car rental section and API tests against the public `restful-api.dev` REST API.
 
 Built with **TypeScript + Playwright**, using the Page Object Model and a stealth fixture to handle Booking.com's bot detection.
 
